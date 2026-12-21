@@ -4,7 +4,7 @@
   "rainfallYearEndingOctober": 2027,
   "startDate": "2026-11-01",
   "endDate": "2027-10-31",
-  "updatedAt": "2026-12-20T23:40:59.564Z",
+  "updatedAt": "2026-12-21T05:52:49.348Z",
   "source": "BOM Daily Weather Observations station 018083",
   "daily": [
     {
@@ -306,6 +306,12 @@
       "rainfall_mm": 0,
       "cumulative_mm": 10,
       "x": 1.6129032258064515
+    },
+    {
+      "date": "2026-12-21",
+      "rainfall_mm": 0,
+      "cumulative_mm": 10,
+      "x": 1.6451612903225805
     }
   ]
 }
